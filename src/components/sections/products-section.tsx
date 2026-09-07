@@ -18,8 +18,8 @@ const products = [
     name: "Botforge",
     description:
       "Plataforma SaaS de chatbots para WhatsApp. Crie bots sem código para automatizar o atendimento ao cliente, potenciada por IA.",
-    cta: "Experimentar Botforge",
-    href: "#",
+    cta: "Pedir demonstração",
+    href: "https://wa.me/244949344625",
     icon: MessageSquare,
   },
 ];

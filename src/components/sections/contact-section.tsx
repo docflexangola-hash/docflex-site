@@ -88,7 +88,7 @@ export default function ContactSection() {
                       onChange={(e) =>
                         setFormData({ ...formData, name: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-lg border border-white/30 bg-white/50 backdrop-blur-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors"
+                      className="w-full px-4 py-3 rounded-lg border border-border bg-white/70 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors"
                       placeholder="O seu nome"
                     />
                   </div>
@@ -108,7 +108,7 @@ export default function ContactSection() {
                       onChange={(e) =>
                         setFormData({ ...formData, email: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-lg border border-white/30 bg-white/50 backdrop-blur-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors"
+                      className="w-full px-4 py-3 rounded-lg border border-border bg-white/70 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors"
                       placeholder="email@exemplo.ao"
                     />
                   </div>
@@ -128,7 +128,7 @@ export default function ContactSection() {
                       onChange={(e) =>
                         setFormData({ ...formData, message: e.target.value })
                       }
-                      className="w-full px-4 py-3 rounded-lg border border-white/30 bg-white/50 backdrop-blur-sm text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors resize-none"
+                      className="w-full px-4 py-3 rounded-lg border border-border bg-white/70 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary transition-colors resize-none"
                       placeholder="Como podemos ajudar?"
                     />
                   </div>
@@ -143,13 +143,13 @@ export default function ContactSection() {
                   </Button>
 
                   {sent && (
-                    <p className="text-sm text-green-600 text-center">
+                    <p className="text-sm text-green-700 text-center">
                       Mensagem enviada com sucesso!
                     </p>
                   )}
 
                   {error && (
-                    <p className="text-sm text-red-600 text-center">
+                    <p className="text-sm text-red-700 text-center">
                       {error}
                     </p>
                   )}
@@ -171,42 +171,53 @@ export default function ContactSection() {
               <h3 className="font-heading text-xl font-bold text-foreground mb-3">
                 Opções de contacto
               </h3>
-              <p className="text-muted-foreground mb-4">
-                Fale connosco da forma que preferir: ligue, envie mensagem no
+              <p className="text-muted-foreground mb-2">
+                Fale connosco da forma que preferir — ligue, envie mensagem no
                 WhatsApp ou escreva-nos por email.
+              </p>
+              <p className="text-muted-foreground text-sm mb-4">
+                Respondemos dentro de um dia útil (dias de semana).
               </p>
               <div className="flex flex-col gap-3">
                 <Button
                   asChild
-                  variant="brand"
+                  variant="default"
+                  size="lg"
                 >
                   <a
                     href="https://wa.me/244949344625"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    <MessageSquare className="size-4 mr-2" />
-                    Falar no WhatsApp — +244 949 344 625
+                    <MessageSquare className="size-5 mr-2" />
+                    Falar no WhatsApp
                   </a>
                 </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                >
-                  <a href="tel:+244949344625">
-                    <Phone className="size-4 mr-2" />
-                    Ligar — +244 949 344 625
-                  </a>
-                </Button>
-                <Button
-                  asChild
-                  variant="outline"
-                >
-                  <a href="mailto:docflex.angola@gmail.com">
-                    <Mail className="size-4 mr-2" />
-                    Email — docflex.angola@gmail.com
-                  </a>
-                </Button>
+                <div className="flex gap-3">
+                  <Button
+                    asChild
+                    variant="outline"
+                    className="flex-1"
+                  >
+                    <a href="tel:+244949344625">
+                      <Phone className="size-4 mr-2" />
+                      Ligar
+                    </a>
+                  </Button>
+                  <Button
+                    asChild
+                    variant="outline"
+                    className="flex-1"
+                  >
+                    <a href="mailto:docflex.angola@gmail.com">
+                      <Mail className="size-4 mr-2" />
+                      Email
+                    </a>
+                  </Button>
+                </div>
+                <p className="text-xs text-muted-foreground">
+                  WhatsApp: +244 949 344 625 · Email: docflex.angola@gmail.com
+                </p>
               </div>
             </div>
 

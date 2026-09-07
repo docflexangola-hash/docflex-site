@@ -143,7 +143,7 @@ export default function PortfolioSection() {
                   href={project.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-[var(--color-brand-blue)] font-semibold text-sm hover:underline underline-offset-4 transition-all"
+                  className="inline-flex items-center gap-1.5 text-[var(--color-brand-blue)] font-semibold text-sm hover:underline underline-offset-4 transition-all group"
                 >
                   Ver site
                   <svg width="14" height="14" viewBox="0 0 14 14" fill="none" className="transition-transform group-hover:translate-x-0.5">

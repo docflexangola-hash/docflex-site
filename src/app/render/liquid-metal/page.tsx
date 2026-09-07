@@ -65,7 +65,9 @@ export default function LiquidMetalRenderPage() {
           ms: number
         ): string => {
           mount?.setFrame(ms);
-          mount?.render(performance.now());
+          (mount as unknown as { render: (time: number) => void }).render(
+            performance.now()
+          );
           const canvas = mount?.canvasElement;
           return canvas ? canvas.toDataURL("image/jpeg", 0.95) : "";
         };

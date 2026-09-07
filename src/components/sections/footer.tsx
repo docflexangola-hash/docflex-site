@@ -2,7 +2,7 @@ import { MapPin, MessageSquare, Phone, Mail } from "lucide-react";
 
 const products = [
   { name: "Dinheiro em Mão", href: "https://dinheiroemmao.com" },
-  { name: "Botforge", href: "#" },
+  { name: "Botforge", href: "https://wa.me/244949344625" },
 ];
 
 const services = [
@@ -50,10 +50,10 @@ export default function Footer() {
               Soluções completas de tecnologia para Angola. Desenvolvimento de
               sites, apps, consultoria e automação.
             </p>
-            <p className="text-silver/60 font-mono text-xs">
+            <p className="text-silver/80 font-mono text-xs">
               DocFlex Angola — Prestação de Serviços, Lda
             </p>
-            <p className="text-silver/60 font-mono text-xs">
+            <p className="text-silver/80 font-mono text-xs">
               NIF: 5002888068
             </p>
           </div>
@@ -130,11 +130,11 @@ export default function Footer() {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
-          <p className="text-silver/60 text-xs">
+          <p className="text-silver/80 text-xs">
             &copy; {currentYear} DocFlex Angola — Prestação de Serviços, Lda.
             Todos os direitos reservados.
           </p>
-          <p className="text-silver/40 text-xs font-mono">
+          <p className="text-silver/70 text-xs font-mono">
             Benguela, Angola
           </p>
         </div>

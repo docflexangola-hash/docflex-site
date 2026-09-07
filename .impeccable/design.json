@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-09-07T00:00:00.000Z",
+  "title": "Design System: DocFlex Angola — Site Institucional",
+  "extensions": {
+    "colorMeta": {
+      "ink": { "role": "neutral", "displayName": "Quase-Preto Tinta", "canonical": "#0A0A0B", "tonalRamp": ["#0A0A0B", "#1c1c1e", "#2e2e31", "#414144", "#545457", "#68686b", "#7b7b7f", "#8f8f92"] },
+      "paper": { "role": "neutral", "displayName": "Papel", "canonical": "#F5F5F3", "tonalRamp": ["#2b2b2a", "#4d4d4b", "#6f6f6d", "#91918e", "#b3b3b0", "#d4d4d1", "#f5f5f3", "#fafaf9"] },
+      "brand-blue": { "role": "primary", "displayName": "Azul da Marca", "canonical": "#1D6FD9", "tonalRamp": ["#0d2a52", "#11366b", "#154284", "#194e9d", "#1d6fd9", "#3d86df", "#66a3e7", "#c8dcf5"] },
+      "brand-blue-deep": { "role": "secondary", "displayName": "Azul Profundo", "canonical": "#0F3D73", "tonalRamp": ["#06182e", "#091f3c", "#0b2749", "#0d2f57", "#0f3d73", "#35629a", "#6d8fbe", "#c7d6e9"] },
+      "accent-blue": { "role": "secondary", "displayName": "Azul Claro", "canonical": "#4FA3F7", "tonalRamp": ["#17355a", "#1f4680", "#2758a6", "#3069cb", "#4fa3f7", "#72b6f9", "#95c9fb", "#e2f1fe"] },
+      "silver": { "role": "neutral", "displayName": "Prateado", "canonical": "#C7CDD6", "tonalRamp": ["#26292e", "#3c4046", "#52575e", "#686e77", "#7e8590", "#a6aeb9", "#c7cdd6", "#eef0f3"] },
+      "surface": { "role": "neutral", "displayName": "Superfície", "canonical": "#FFFFFF", "tonalRamp": ["#2b2b2b", "#4d4d4d", "#6f6f6f", "#919191", "#b3b3b3", "#dcdcdc", "#ffffff", "#ffffff"] },
+      "muted": { "role": "neutral", "displayName": "Cinza Neutro Claro", "canonical": "#E8EAEF", "tonalRamp": ["#2b2d30", "#4d5054", "#6f7378", "#91969d", "#b6bcc4", "#e8eaef", "#f2f3f6", "#fafafb"] },
+      "muted-foreground": { "role": "neutral", "displayName": "Cinza Neutro", "canonical": "#525252", "tonalRamp": ["#161616", "#232323", "#303030", "#3d3d3d", "#525252", "#707070", "#9a9a9a", "#cfcfcf"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Apenas o H1 do hero. Massivo, branco sobre shader." },
+      "body": { "displayName": "Body", "purpose": "Copy explicativa das secções, até ~65ch." },
+      "label": { "displayName": "Label/Mono", "purpose": "Badges, NIF, dados técnicos. Nunca títulos." }
+    },
+    "shadows": [
+      { "name": "card-rest", "value": "0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1)", "purpose": "Shadow lg — cards de vidro em repouso sobre papel." },
+      { "name": "card-hover", "value": "0 20px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.1)", "purpose": "Shadow xl — elevação resposta no hover dos cards." }
+    ],
+    "motion": [
+      { "name": "ease-in-out-quad", "value": "cubic-bezier(0.25, 0.1, 0.25, 1)", "purpose": "Easing padrão do hero liquid metal (reveal do conteúdo)." },
+      { "name": "scroll-reveal", "value": "opacity 0→1, y 30→0, duração 0.5–0.7s, stagger 0.1", "purpose": "Reveal de secções no scroll com useReducedMotion guard." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acção dominante do sistema — azul da marca sobre texto branco.",
+      "html": "<button class=\"ds-btn-primary\">Falar no WhatsApp</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; background: #1D6FD9; color: #FFFFFF; border: none; border-radius: 8px; padding: 8px 16px; font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: background 0.2s; } .ds-btn-primary:hover { background: rgba(29, 111, 217, 0.8); } .ds-btn-primary:focus-visible { outline: 2px solid #1D6FD9; outline-offset: 2px; }"
+    },
+    {
+      "name": "Brand Outline Button",
+      "kind": "button",
+      "refersTo": "button-brand",
+      "description": "CTA secundário DocFlex — transparente com borda azul da marca.",
+      "html": "<button class=\"ds-btn-brand\">Visitar dinheiroemmao.com</button>",
+      "css": ".ds-btn-brand { display: inline-flex; align-items: center; justify-content: center; background: transparent; color: #1D6FD9; border: 1px solid rgba(29, 111, 217, 0.3); border-radius: 8px; padding: 8px 16px; font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: all 0.3s; } .ds-btn-brand:hover { background: rgba(29, 111, 217, 0.05); border-color: rgba(29, 111, 217, 0.5); box-shadow: 0 4px 12px rgba(29, 111, 217, 0.1); } .ds-btn-brand:focus-visible { outline: 2px solid #1D6FD9; outline-offset: 2px; }"
+    },
+    {
+      "name": "Glass Card",
+      "kind": "card",
+      "refersTo": "card-glass",
+      "description": "Bloco de conteúdo em vidro sobre papel — transparência + blur + borda subtil.",
+      "html": "<div class=\"ds-card-glass\"><h3 class=\"ds-card-title\">Desenvolvimento de Sites</h3><p class=\"ds-card-body\">Sites institucionais e e-commerce com design moderno.</p></div>",
+      "css": ".ds-card-glass { background: rgba(255, 255, 255, 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 16px; padding: 24px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); font-family: Inter, sans-serif; } .ds-card-glass:hover { box-shadow: 0 20px 25px -5px rgba(0,0,0,0.1); } .ds-card-title { font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 18px; color: #0A0A0B; margin: 0 0 8px; } .ds-card-body { font-size: 14px; color: #525252; line-height: 1.6; margin: 0; }"
+    },
+    {
+      "name": "Form Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Campo de formulário — vidro claro com anel azul no foco.",
+      "html": "<label class=\"ds-label\">Email</label><input class=\"ds-input\" type=\"email\" placeholder=\"email@exemplo.ao\" />",
+      "css": ".ds-label { display: block; font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; color: #0A0A0B; margin-bottom: 8px; } .ds-input { width: 100%; padding: 12px 16px; border: 1px solid rgba(255,255,255,0.3); background: rgba(255,255,255,0.5); backdrop-filter: blur(8px); border-radius: 8px; font-family: Inter, sans-serif; font-size: 14px; color: #0A0A0B; transition: border-color 0.2s, box-shadow 0.2s; box-sizing: border-box; } .ds-input::placeholder { color: #525252; } .ds-input:focus { outline: none; border-color: #1D6FD9; box-shadow: 0 0 0 2px rgba(29,111,217,0.5); }"
+    },
+    {
+      "name": "Mono Badge",
+      "kind": "chip",
+      "refersTo": "badge-mono",
+      "description": "Pílula técnica em mono — NIF, badges, sobre o hero usa vidro escuro.",
+      "html": "<span class=\"ds-badge\">NIF 5002888068</span>",
+      "css": ".ds-badge { display: inline-flex; align-items: center; height: 20px; border-radius: 9999px; padding: 0 8px; background: #E8EDF5; color: #0A0A0B; font-family: 'IBM Plex Mono', monospace; font-size: 12px; font-weight: 500; white-space: nowrap; } .ds-badge-dark { background: rgba(255,255,255,0.1); color: #FFFFFF; border: 1px solid rgba(255,255,255,0.2); backdrop-filter: blur(8px); }"
+    },
+    {
+      "name": "Nav Link (scrolled)",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Link de navegação desktop após scroll — muted sobre vidro claro.",
+      "html": "<a class=\"ds-nav-link\">Serviços</a>",
+      "css": ".ds-nav-link { font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; color: #525252; text-decoration: none; transition: color 0.2s; cursor: pointer; } .ds-nav-link:hover { color: #4FA3F7; } .ds-nav-link:focus-visible { outline: 2px solid #1D6FD9; outline-offset: 2px; border-radius: 2px; }"
+    },
+    {
+      "name": "Product CTA Link",
+      "kind": "custom",
+      "refersTo": "link-arrow",
+      "description": "Link de portfólio com seta — azul da marca, sublinhado no hover.",
+      "html": "<a class=\"ds-link-arrow\">Ver site <svg viewBox=\"0 0 14 14\" width=\"14\" height=\"14\" fill=\"none\"><path d=\"M1 7h12M8 2l5 5-5 5\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></a>",
+      "css": ".ds-link-arrow { display: inline-flex; align-items: center; gap: 6px; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; color: #1D6FD9; text-decoration: none; transition: text-decoration 0.2s; } .ds-link-arrow:hover { text-decoration: underline; text-underline-offset: 4px; } .ds-link-arrow:focus-visible { outline: 2px solid #1D6FD9; outline-offset: 2px; border-radius: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "O Espectáculo Único",
+    "overview": "O site institucional da DocFlex Angola existe para uma única convicção: um momento de espectáculo por página, nada mais. O hero em liquid metal é esse momento — uma superfície fluida, prateada e azul que sugere tecnologia líquida em movimento. Tudo o resto da página é deliberadamente disciplinado, limpo e sério: fundos off-white, cards de vidro, tipografia geométrica com presença e muito respiro vertical.",
+    "keyCharacteristics": [
+      "Um único momento de espectáculo (hero liquid metal); todo o resto é cálculo sereno",
+      "Tom técnico-corporativo sério, sem tom startup descontraída",
+      "Vidro: cards com backdrop-blur, transparência branca, bordas subtis",
+      "Respiro vertical generoso (py-24), conteúdo nunca comprimido",
+      "Mobile-first — o telemóvel é o dispositivo mais usado em Angola",
+      "Prateado + azul sobre quase-preto no hero; papel + preto + azul fora dele"
+    ],
+    "rules": [
+      { "name": "A Regra do Espectáculo Único", "body": "O liquid metal é o único momento de espectáculo da página. Nenhuma outra secção deve competir com ele — nada de gradientes vivos, cores saturadas ou efeitos chamativos fora do hero.", "section": "colors" },
+      { "name": "A Regra do Quase-Preto", "body": "Nunca uses preto puro (#000). O tom mais escuro é o ink (#0A0A0B).", "section": "colors" },
+      { "name": "A Regra Mono-Mínimo", "body": "IBM Plex Mono só para detalhes técnicos/legais. Nunca para títulos, parágrafos ou nav.", "section": "typography" },
+      { "name": "A Regra do Vidro Sereno", "body": "Fora do hero, a profundidade vem de transparência + blur + borda subtil, nunca de sombras duplas.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do reservar exatamente um momento de espectáculo (o hero liquid metal) e manter todas as outras secções sóbrias.",
+      "Do usar os tokens da marca (brand-blue, ink, paper, silver) — nunca a paleta genérica do shadcn para superfícies principais.",
+      "Do manter o mono (IBM Plex Mono) apenas para detalhes técnicos: NIF, badges, labels.",
+      "Do dar respiro vertical generoso entre secções (py-24).",
+      "Do usar vidro (backdrop-blur-md, bg-white/70, border-white/20) para superfícies sobre papel."
+    ],
+    "donts": [
+      "Don't usar preto puro — o mais escuro é ink (#0A0A0B).",
+      "Don't repetir o botão liquid metal fora do hero.",
+      "Don't usar gradientes vivos, cores saturadas ou efeitos chamativos nas secções institucionais.",
+      "Don't usar text-silver/60 em fundo claro (contraste insuficiente).",
+      "Don't usar Inter como fonte de títulos — display é sempre Space Grotesk."
+    ]
+  }
+}

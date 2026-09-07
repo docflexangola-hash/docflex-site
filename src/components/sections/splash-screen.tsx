@@ -13,6 +13,14 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
   const [phase, setPhase] = useState<"enter" | "hold" | "exit">("enter");
 
   useEffect(() => {
+    if (sessionStorage.getItem("dfx_seen_splash")) {
+      onComplete();
+      return;
+    }
+    sessionStorage.setItem("dfx_seen_splash", "1");
+  }, [onComplete]);
+
+  useEffect(() => {
     const enterTimer = setTimeout(() => setPhase("hold"), 400);
     const holdTimer = setTimeout(() => setPhase("exit"), 1000);
     const exitTimer = setTimeout(() => onComplete(), 1500);
@@ -30,7 +38,7 @@ export default function SplashScreen({ onComplete }: SplashScreenProps) {
         className="fixed inset-0 z-[100] flex items-center justify-center bg-ink"
         initial={{ opacity: 1 }}
         animate={{ opacity: 0 }}
-        transition={{ duration: 0.3, delay: 0.3 }}
+        transition={{ duration: 0.3, delay: 0.2 }}
         onAnimationComplete={onComplete}
       >
         <img src="/logo.svg" alt="DocFlex Angola" className="w-32 h-32" />

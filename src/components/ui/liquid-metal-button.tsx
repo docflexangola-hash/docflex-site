@@ -78,10 +78,7 @@ export function LiquidMetalButton({
     const loadShader = async () => {
       try {
         if (shaderRef.current) {
-          if (shaderMount.current?.destroy) {
-            shaderMount.current.destroy();
-          }
-
+          shaderMount.current?.dispose();
           shaderMount.current = new ShaderMount(
             shaderRef.current,
             liquidMetalFragmentShader,
@@ -109,10 +106,8 @@ export function LiquidMetalButton({
     loadShader();
 
     return () => {
-      if (shaderMount.current?.destroy) {
-        shaderMount.current.destroy();
-        shaderMount.current = null;
-      }
+      shaderMount.current?.dispose();
+      shaderMount.current = null;
     };
   }, []);
 
@@ -246,7 +241,7 @@ export function LiquidMetalButton({
                 height: `${dimensions.innerHeight}px`,
                 margin: "2px",
                 borderRadius: "100px",
-                background: "linear-gradient(180deg, #202020 0%, #000000 100%)",
+                background: "linear-gradient(180deg, #20242B 0%, #0A0A0B 100%)",
                 boxShadow: isPressed
                   ? "inset 0px 2px 4px rgba(0, 0, 0, 0.4), inset 0px 1px 2px rgba(0, 0, 0, 0.3)"
                   : "none",
@@ -320,13 +315,23 @@ export function LiquidMetalButton({
               border: "none",
               cursor: "pointer",
               outline: "none",
+              borderRadius: "100px",
+              transition: "box-shadow 0.2s ease",
               zIndex: 40,
               transformStyle: "preserve-3d",
               transform: "translateZ(25px)",
-              transition:
-                "all 0.8s cubic-bezier(0.4, 0, 0.2, 1)",
               overflow: "hidden",
-              borderRadius: "100px",
+            }}
+            onFocus={() => {
+              if (buttonRef.current) {
+                buttonRef.current.style.boxShadow =
+                  "0 0 0 3px rgba(29,111,217,0.7)";
+              }
+            }}
+            onBlur={() => {
+              if (buttonRef.current) {
+                buttonRef.current.style.boxShadow = "none";
+              }
             }}
             aria-label={label}
           >
