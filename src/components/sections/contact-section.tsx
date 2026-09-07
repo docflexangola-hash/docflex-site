@@ -3,7 +3,7 @@
 import { motion, useReducedMotion } from "framer-motion";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Send, MessageSquare } from "lucide-react";
+import { Send, MessageSquare, Phone, Mail } from "lucide-react";
 import { useState } from "react";
 
 export default function ContactSection() {
@@ -169,36 +169,52 @@ export default function ContactSection() {
           >
             <div>
               <h3 className="font-heading text-xl font-bold text-foreground mb-3">
-                WhatsApp directo
+                Opções de contacto
               </h3>
               <p className="text-muted-foreground mb-4">
-                Para uma resposta rápida, fale connosco directamente no
-                WhatsApp.
+                Fale connosco da forma que preferir: ligue, envie mensagem no
+                WhatsApp ou escreva-nos por email.
               </p>
-              <Button
-                asChild
-                variant="brand"
-              >
-                <a
-                  href="https://wa.me/244933986318"
-                  target="_blank"
-                  rel="noopener noreferrer"
+              <div className="flex flex-col gap-3">
+                <Button
+                  asChild
+                  variant="brand"
                 >
-                  <MessageSquare className="size-4 mr-2" />
-                  Falar no WhatsApp
-                </a>
-              </Button>
+                  <a
+                    href="https://wa.me/244949344625"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <MessageSquare className="size-4 mr-2" />
+                    Falar no WhatsApp — +244 949 344 625
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                >
+                  <a href="tel:+244949344625">
+                    <Phone className="size-4 mr-2" />
+                    Ligar — +244 949 344 625
+                  </a>
+                </Button>
+                <Button
+                  asChild
+                  variant="outline"
+                >
+                  <a href="mailto:docflex.angola@gmail.com">
+                    <Mail className="size-4 mr-2" />
+                    Email — docflex.angola@gmail.com
+                  </a>
+                </Button>
+              </div>
             </div>
 
             <div className="border-t border-border pt-8">
               <h3 className="font-heading text-xl font-bold text-foreground mb-3">
-                Email e dados empresariais
+                Dados empresariais
               </h3>
               <div className="space-y-2 text-muted-foreground">
-                <p>
-                  <strong className="text-foreground">Email:</strong>{" "}
-                  docflex.angola@gmail.com
-                </p>
                 <p>
                   <strong className="text-foreground">Sede:</strong> Benguela,
                   Angola

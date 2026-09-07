@@ -42,7 +42,7 @@ export default function Home() {
           primaryCtaLabel="Falar no WhatsApp"
           secondaryCtaLabel="Conhecer os serviços"
           onPrimaryCtaClick={() =>
-            window.open("https://wa.me/244933986318", "_blank")
+            window.open("https://wa.me/244949344625", "_blank")
           }
           onSecondaryCtaClick={() =>
             document

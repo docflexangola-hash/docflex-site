@@ -1,4 +1,4 @@
-import { MapPin, MessageSquare } from "lucide-react";
+import { MapPin, MessageSquare, Phone, Mail } from "lucide-react";
 
 const products = [
   { name: "Dinheiro em Mão", href: "https://dinheiroemmao.com" },
@@ -97,9 +97,18 @@ export default function Footer() {
                 <span>Benguela, Angola</span>
               </div>
               <div className="flex items-center gap-2">
-                <MessageSquare className="size-4 text-silver/60" />
+                <Phone className="size-4 text-silver/60 shrink-0" />
                 <a
-                  href="https://wa.me/244933986318"
+                  href="tel:+244949344625"
+                  className="hover:text-white transition-colors"
+                >
+                  +244 949 344 625
+                </a>
+              </div>
+              <div className="flex items-center gap-2">
+                <MessageSquare className="size-4 text-silver/60 shrink-0" />
+                <a
+                  href="https://wa.me/244949344625"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-white transition-colors"
@@ -107,7 +116,15 @@ export default function Footer() {
                   WhatsApp Business
                 </a>
               </div>
-              <p className="text-silver/60">docflex.angola@gmail.com</p>
+              <div className="flex items-center gap-2">
+                <Mail className="size-4 text-silver/60 shrink-0" />
+                <a
+                  href="mailto:docflex.angola@gmail.com"
+                  className="hover:text-white transition-colors"
+                >
+                  docflex.angola@gmail.com
+                </a>
+              </div>
             </div>
           </div>
         </div>

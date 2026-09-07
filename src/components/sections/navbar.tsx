@@ -100,7 +100,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="https://wa.me/244933986318"
+            href="https://wa.me/244949344625"
             target="_blank"
             rel="noopener noreferrer"
             className={`text-sm font-semibold px-4 py-2 rounded-lg transition-all duration-300 ${
@@ -152,7 +152,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href="https://wa.me/244933986318"
+              href="https://wa.me/244949344625"
               target="_blank"
               rel="noopener noreferrer"
               className="border border-[var(--color-brand-blue)]/30 text-[var(--color-brand-blue)] font-semibold py-2 px-4 rounded-lg text-center hover:bg-[var(--color-brand-blue)]/5 hover:border-[var(--color-brand-blue)]/50 transition-all duration-300 mt-2"
