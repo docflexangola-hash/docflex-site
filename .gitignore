@@ -42,3 +42,6 @@ next-env.d.ts
 
 # video pipeline build artifacts
 /render-frames/
+
+.vercel
+.env*
